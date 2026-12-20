@@ -1,0 +1,9 @@
+ load "msh3"
+ mesh3 Th3=cube(10,15,5);
+ savemesh(Th3, "surf.mesh");
+ savesurfacemesh(Th3, "surfreal.mesh");
+ mesh3 ThS3 = trunc(Th3, 1, split=3);
+ meshS ThSS = ThS3.Gamma;
+ savesurfacemesh(ThS3, "surfacesplit.mesh");
+ savemesh(ThSS,"GammaSplit.mesh" );
+

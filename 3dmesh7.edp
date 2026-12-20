@@ -1,0 +1,9 @@
+ load "msh3"
+ int n= 10;
+ int nvb = (n+1)^3 - (n-1)^3;// Nb boundary vertices
+ int ntb = n*n*12; // Nb of Boundary triangle
+ mesh3 Th=cube(n,n,n);
+ Th = buildBdMesh(Th); // build the surface mesh
+ // build Th1, the surface of Th, defined by triangles elements and edges border elements list
+ meshS Th1 = Th.Gamma;
+
